@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    cout << "Bye git!\n" << endl;
+    cout << "Hello git!\n" << endl;
     return 0;
 }
